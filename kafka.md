@@ -11,3 +11,10 @@ linger.ms
 
 max.request.size 
 默认是1M，请求的最大字节数
+
+kafka配置注意事项：
+bootstrap.servers  集群地址
+retries  重试次数
+batch.size  批量字节数限制
+linger.ms   批量发送最大间隔时间
+
