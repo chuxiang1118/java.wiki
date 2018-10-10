@@ -18,3 +18,4 @@ retries  重试次数
 batch.size  批量字节数限制
 linger.ms   批量发送最大间隔时间
 
+kafka调优：https://www.cnblogs.com/videring/articles/6438912.html
